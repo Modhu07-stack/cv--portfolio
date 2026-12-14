@@ -93,7 +93,7 @@ export function Hero() {
               <div className="relative h-[400px] w-full overflow-hidden rounded-xl bg-[#0B110E] sm:h-[460px] lg:h-full lg:min-h-[460px]">
                 {!imgError ? (
                   <img
-                    src={PROFILE.portraitPath}
+                    src="./assets/aistudio/WhatsApp_Image_2026-12-14_at_11.31.25_AM_c3fa26c1.jpeg"
                     alt="Portrait of Mohammad Mehedi Hasan Modhu"
                     referrerPolicy="no-referrer"
                     onError={() => setImgError(true)}
